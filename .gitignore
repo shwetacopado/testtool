@@ -33,7 +33,7 @@ node_modules/
 # MacOS system files
 .DS_Store
 
-# Windows system files
+# Windows system filesa
 Thumbs.db
 ehthumbs.db
 [Dd]esktop.ini
@@ -47,7 +47,10 @@ $RECYCLE.BIN/
 **/.venv/
 **/venv/
 
-.copado
+.copado/agentia/config.user.json
+.copado/agentia/idex
+.copado/agentia/metadata-index
+.copado/agentia/apex.tests.*.json
 # Local editor configuration folders specific to a local setup
 # There are more editors, but those two are some of the most used ones
 .idea
@@ -77,3 +80,10 @@ $RECYCLE.BIN/
 #**/installedPackages/**
 #**/dashboards/**
 #**/reports/**
+.agentia/**
+.agents
+settings.json
+.agents
+.claude
+.cursor
+skills-lock.json
